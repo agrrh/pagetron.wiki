@@ -1,12 +1,12 @@
 One may want not to check website with just single blackbox exporter.
 
-## Self-hosted monitoring infrastructure
+# Self-hosted monitoring infrastructure
 
 You may use multiple `blackbox_exporters` in various regions and scrape all of them.
 
 Webside may be considered available in case at least n% of checks were successful.
 
-## Rely on external services
+# Rely on external services
 
 This may be your cloud provider's LB metrics or external monitoring service.
 
