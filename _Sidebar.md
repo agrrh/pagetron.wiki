@@ -1,3 +1,3 @@
 [Quickstart](Quickstart)
 
-[External metrics](Advanced-monitoring-options)
+[External metrics](External-metrics)
