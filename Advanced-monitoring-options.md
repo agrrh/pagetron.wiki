@@ -1,7 +1,5 @@
 One may want not to check website with blackbox exporter.
 
-Other options are:
-
 ## Rely on external metrics
 
 This may be your cloud provider's LB metrics or external monitoring service.
@@ -50,4 +48,4 @@ query1m: |-
 
 For example, you may host 3 `blackbox_exporters` in various regions and scrape all of them.
 
-Then webside may be considered available in case 2/3 checks were successful.
+Webside may be considered available in case at least 2/3 checks were successful.
