@@ -1,2 +1,3 @@
-- [Home](Home)
-- [Quickstart](Quickstart)
+[Quickstart](Quickstart)
+
+[External metrics](Advanced-monitoring-options)
