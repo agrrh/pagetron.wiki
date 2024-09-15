@@ -1,4 +1,6 @@
-It's possible to not expose service from your cluster via Ingress, but to export static website to S3 bucket.
+It's possible not only to expose service from your cluster via Ingress, but also to export static website to S3 bucket.
+
+You may use one of those features, or both of them at once.
 
 One need to provide:
 
